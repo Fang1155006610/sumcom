@@ -1,9 +1,12 @@
 <!DOCTYPE html>
 <html lang="th">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Math Challenge - Game</title>
+
+    <title>Math Challenge</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -11,74 +14,152 @@
 
     <div class="game-container">
 
-        <!-- back,hint -->
+        <!-- =========================
+             แถบบน
+        ========================== -->
+
         <div class="top-bar">
-            <button class="small-button" onclick="location.href='index.html'">
-                ← back
+
+            <button
+                class="small-button"
+                onclick="location.href='index.html'">
+                ← BACK
             </button>
 
             <h1>Math Challenge</h1>
 
-            <button class="small-button hint-button" onclick="showHint()">
-                💡 Hint
+            <button
+                class="small-button hint-button"
+                onclick="showHint()">
+                💡 HINT
             </button>
+
         </div>
 
-        <!-- goal -->
+
+        <!-- =========================
+             เป้าหมาย
+        ========================== -->
+
         <div class="target-box">
-            <p>goal</p>
-            <div id="target">24</div>
+
+            <p>TARGET</p>
+
+            <div id="target">
+                24
+            </div>
+
         </div>
 
-        <!-- number -->
+
+        <!-- =========================
+             ตัวเลข
+        ========================== -->
+
         <div class="number-area">
-            <p>choose 2 numbers</p>
-            <div id="numbers" class="numbers"></div>
+
+            <p>
+                CHOOSE NUMBER
+            </p>
+
+            <div
+                id="numbers"
+                class="numbers">
+            </div>
+
         </div>
 
-        <!-- operator -->
+
+        <!-- =========================
+             เครื่องหมาย
+        ========================== -->
+
         <div class="operator-area">
-            <p>choose an operator</p>
+
+            <p>
+                CHOOSE OPERATOR
+            </p>
 
             <div class="operators">
+
                 <button onclick="chooseOperator('+')">+</button>
+
                 <button onclick="chooseOperator('-')">−</button>
+
                 <button onclick="chooseOperator('*')">×</button>
+
                 <button onclick="chooseOperator('/')">÷</button>
-                <button onclick="chooseOperator('^2')">^2</button>
-                <button onclick="chooseOperator('Math.sqrt(number)')">√</button>
+
+                <button onclick="chooseOperator('^')">x²</button>
+
+                <button onclick="chooseOperator('√')">√</button>
+
             </div>
+
         </div>
 
-        <!-- output area -->
+
+        <!-- =========================
+             แสดงสิ่งที่เลือก
+        ========================== -->
+
         <div class="expression-box">
+
             <span id="selectedExpression">
-                choose 2 numbers
+                CHOSE NUMBER
             </span>
+
         </div>
 
-        <!-- buttom -->
+
+        <!-- =========================
+             ปุ่มควบคุม
+        ========================== -->
+
         <div class="action-buttons">
-            <button onclick="undo()" class="undo-button">
-                ↩ undo
+
+            <button
+                onclick="undo()"
+                class="undo-button">
+                ↩ UNDO
             </button>
 
-            <button onclick="newGame()" class="new-game-button">
-                🔄 new
+            <button
+                onclick="newGame()"
+                class="new-game-button">
+                🔄 NEW
             </button>
+
         </div>
 
-        <!-- Hint -->
-        <div id="hintBox" class="hint-box hidden">
-            <h3>💡 solution</h3>
+
+        <!-- =========================
+             Hint
+        ========================== -->
+
+        <div
+            id="hintBox"
+            class="hint-box hidden">
+
+            <h3>
+                💡 SOLUTION
+            </h3>
+
             <p id="hintText"></p>
+
         </div>
 
-        <!-- status -->
+
+        <!-- =========================
+             ข้อความสถานะ
+        ========================== -->
+
         <div id="message"></div>
 
     </div>
 
+
     <script src="game.js"></script>
+
 </body>
 </html>
